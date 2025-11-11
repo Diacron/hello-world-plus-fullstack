@@ -1,0 +1,20 @@
+{
+  "name": "hello-world-plus",
+  "version": "1.0.0",
+  "description": "Minimalist full-stack Hello World app",
+  "scripts": {
+    "backend": "node backend/server.js",
+    "frontend": "vite frontend",
+    "dev": "npm run backend & npm run frontend"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.1",
+    "vite": "^5.0.0"
+  }
+}
