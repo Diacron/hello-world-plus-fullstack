@@ -1,3 +1,18 @@
+<!--
+  APP WORKFLOW EXPLANATION:
+
+  This index.html file is the entry point for the entire frontend application. Here's how it fits into the workflow:
+
+  1. When you visit the app in your browser, this HTML file is loaded first
+  2. The <div id="root"></div> is initially empty - it serves as the "mounting point" where React will inject your entire app
+  3. The <script> tag loads index.jsx, which is the JavaScript file that bootstraps (starts up) your React application
+  4. index.jsx imports and renders the App.jsx component into the #root div
+  5. App.jsx then makes a fetch request to the backend server (server.js) at http://localhost:3001/api/hello
+  6. The backend responds with JSON data, which App.jsx displays on the screen
+
+  Think of this file as the foundation: it provides the basic HTML structure and tells the browser where to load
+  the JavaScript that builds your interactive React application.
+-->
 <!DOCTYPE html>
 <html lang="en">
 <head>
